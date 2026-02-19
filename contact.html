@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Clint Ratliff — Illustrator & Sculptor</title>
+    <meta name="description"
+        content="Get in touch with Clint Ratliff for commissions, inquiries, and collaborations. Reach out via email, phone, or the contact form.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__logo">
+                Clint Ratliff <span>Art & Illustration</span>
+            </a>
+            <div class="nav__links" id="navLinks">
+                <a href="index.html" class="nav__link">Home</a>
+                <a href="shop.html" class="nav__link">Shop</a>
+                <a href="services.html" class="nav__link">Services</a>
+                <a href="about.html" class="nav__link">About</a>
+                <a href="contact.html" class="nav__link nav__link--active">Contact</a>
+                <div class="nav__cart" id="navCartBtn" title="View Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 01-8 0" />
+                    </svg>
+                    <span class="nav__cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+            <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <p class="label-text page-hero__label fade-in">Get In Touch</p>
+            <h1 class="page-hero__title fade-in fade-in-delay-1">Contact</h1>
+            <div class="divider divider--center fade-in fade-in-delay-2"></div>
+            <p class="page-hero__desc fade-in fade-in-delay-2">
+                Have a project in mind, a question about my work, or interested in a commission? I'd love to hear from
+                you.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="section">
+        <div class="container">
+            <div class="services-grid fade-in fade-in-delay-2"
+                style="grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));">
+                <div class="service-card" style="text-align: center;">
+                    <div class="service-card__icon" style="margin-left: auto; margin-right: auto;">✉️</div>
+                    <h3 class="service-card__title">Email</h3>
+                    <p class="service-card__desc" style="margin-bottom: 0;">
+                        <a href="mailto:clintratliff333@gmail.com"
+                            style="color: var(--accent); text-decoration: none;">clintratliff333@gmail.com</a>
+                    </p>
+                </div>
+                <div class="service-card" style="text-align: center;">
+                    <div class="service-card__icon" style="margin-left: auto; margin-right: auto;">📞</div>
+                    <h3 class="service-card__title">Phone</h3>
+                    <p class="service-card__desc" style="margin-bottom: 0;">
+                        <a href="tel:423-315-9533" style="color: var(--accent); text-decoration: none;">423-315-9533</a>
+                    </p>
+                </div>
+                <div class="service-card" style="text-align: center;">
+                    <div class="service-card__icon" style="margin-left: auto; margin-right: auto;">⏰</div>
+                    <h3 class="service-card__title">Response Time</h3>
+                    <p class="service-card__desc" style="margin-bottom: 0;">
+                        Typically within 24–48 hours
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: var(--space-xl);">
+                <p class="label-text fade-in">Send a Message</p>
+                <h2 class="fade-in fade-in-delay-1" style="margin-top: var(--space-sm);">Inquiry Form</h2>
+                <div class="divider divider--center fade-in fade-in-delay-2"></div>
+            </div>
+
+            <form class="form form--centered fade-in fade-in-delay-2" id="contactForm">
+                <div class="form__row">
+                    <div class="form__group">
+                        <label class="form__label" for="contactName">Full Name *</label>
+                        <input type="text" class="form__input" id="contactName" name="name" placeholder="Your name"
+                            required>
+                    </div>
+                    <div class="form__group">
+                        <label class="form__label" for="contactEmail">Email Address *</label>
+                        <input type="email" class="form__input" id="contactEmail" name="email"
+                            placeholder="you@example.com" required>
+                    </div>
+                </div>
+                <div class="form__group">
+                    <label class="form__label" for="contactSubject">Subject *</label>
+                    <select class="form__select" id="contactSubject" name="subject" required>
+                        <option value="" disabled selected>Select a subject</option>
+                        <option value="Commission Inquiry">Commission Inquiry</option>
+                        <option value="Art Purchase Question">Art Purchase Question</option>
+                        <option value="Collaboration">Collaboration Opportunity</option>
+                        <option value="Speaking / Teaching">Speaking or Teaching Inquiry</option>
+                        <option value="General Question">General Question</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form__group">
+                    <label class="form__label" for="contactBudget">Budget Range (optional)</label>
+                    <select class="form__select" id="contactBudget" name="budget">
+                        <option value="" disabled selected>Select a range</option>
+                        <option value="Under $100">Under $100</option>
+                        <option value="$100 - $300">$100 – $300</option>
+                        <option value="$300 - $500">$300 – $500</option>
+                        <option value="$500 - $1000">$500 – $1,000</option>
+                        <option value="$1000+">$1,000+</option>
+                    </select>
+                </div>
+                <div class="form__group">
+                    <label class="form__label" for="contactMessage">Your Message *</label>
+                    <textarea class="form__textarea" id="contactMessage" name="message" rows="6"
+                        placeholder="Tell me about your project, idea, or question…" required></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--full" id="contactSubmitBtn">Send Message</button>
+                <div class="form__message" id="contactFormMsg"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: var(--space-xl);">
+                <p class="label-text fade-in">Common Questions</p>
+                <h2 class="fade-in fade-in-delay-1" style="margin-top: var(--space-sm);">Frequently Asked</h2>
+                <div class="divider divider--center fade-in fade-in-delay-2"></div>
+            </div>
+
+            <div style="max-width: 700px; margin: 0 auto;" class="fade-in fade-in-delay-2">
+                <div class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>How do I commission a custom piece?</span>
+                        <svg class="faq-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Start by reaching out through the form above or emailing me directly. Describe your vision,
+                            timeline, and budget. I'll reply within 24–48 hours to discuss details and next steps.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>What types of artwork do you accept commissions for?</span>
+                        <svg class="faq-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>I specialize in character illustrations, book and Bible illustrations, 3D sculpture concepts,
+                            custom portraits, and digital art. Visit my <a href="services.html"
+                                style="color: var(--accent);">Services</a> page for full details and pricing.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>How long does a typical commission take?</span>
+                        <svg class="faq-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Timelines vary by complexity. Simple illustrations can take 1–2 weeks, while detailed
+                            multi-figure scenes or sculpture concepts may take 3–6 weeks. We'll agree on a timeline
+                            before starting.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>Do you offer prints or digital downloads?</span>
+                        <svg class="faq-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Yes! Browse my <a href="shop.html" style="color: var(--accent);">Art Shop</a> for available
+                            digital prints and artwork. All purchases include high-resolution digital files delivered
+                            instantly.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>What are your payment terms?</span>
+                        <svg class="faq-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Commissions typically require a 50% deposit to begin, with the remaining balance due upon
+                            completion and your approval. Shop purchases are paid in full at checkout.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <a href="index.html" class="nav__logo">
+                        Clint Ratliff <span>Art & Illustration</span>
+                    </a>
+                    <p>Bridging storytelling and visual art through dynamic illustrations, sculptures, and digital
+                        creations.</p>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Navigate</h4>
+                    <a href="index.html" class="footer__link">Home</a>
+                    <a href="shop.html" class="footer__link">Art Shop</a>
+                    <a href="services.html" class="footer__link">Services</a>
+                    <a href="about.html" class="footer__link">About</a>
+                    <a href="contact.html" class="footer__link">Contact</a>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Services</h4>
+                    <a href="services.html" class="footer__link">Book & Bible Illustration</a>
+                    <a href="services.html" class="footer__link">Character Illustration</a>
+                    <a href="services.html" class="footer__link">3D Sculpture Design</a>
+                    <a href="services.html" class="footer__link">Custom Portraits</a>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Contact</h4>
+                    <a href="mailto:clintratliff333@gmail.com" class="footer__link">clintratliff333@gmail.com</a>
+                    <a href="tel:423-315-9533" class="footer__link">423-315-9533</a>
+                    <a href="contact.html" class="footer__link">Inquiry Form</a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Clint Ratliff. All rights reserved.</p>
+                <p>Crafted with passion for art</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-panel__header">
+            <span class="cart-panel__title">Shopping Cart</span>
+            <button class="cart-panel__close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-panel__items" id="cartItems">
+            <p class="cart-panel__empty">Your cart is empty</p>
+        </div>
+        <div class="cart-panel__footer">
+            <div class="cart-panel__total">
+                <span>Total</span>
+                <span class="cart-panel__total-amount" id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn--primary btn--full" id="checkoutBtn" disabled>Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/shop.js"></script>
+    <script>
+        // --- Contact Form Handling ---
+        const contactForm = document.getElementById('contactForm');
+        const contactMsg = document.getElementById('contactFormMsg');
+
+        if (contactForm) {
+            contactForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+                const btn = document.getElementById('contactSubmitBtn');
+                btn.textContent = 'Sending…';
+                btn.disabled = true;
+
+                // Simulate send (replace with real endpoint)
+                setTimeout(() => {
+                    contactMsg.className = 'form__message form__message--success';
+                    contactMsg.textContent = 'Thank you! Your message has been sent. I\'ll get back to you within 24–48 hours.';
+                    contactForm.reset();
+                    btn.textContent = 'Send Message';
+                    btn.disabled = false;
+                }, 1200);
+            });
+        }
+
+        // --- FAQ Accordion ---
+        document.querySelectorAll('.faq-item__question').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.closest('.faq-item');
+                const isOpen = item.classList.contains('faq-item--open');
+
+                // Close all
+                document.querySelectorAll('.faq-item').forEach(i => {
+                    i.classList.remove('faq-item--open');
+                    i.querySelector('.faq-item__question').setAttribute('aria-expanded', 'false');
+                });
+
+                // Open clicked (if was closed)
+                if (!isOpen) {
+                    item.classList.add('faq-item--open');
+                    btn.setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

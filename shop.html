@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Shop — Clint Ratliff</title>
+    <meta name="description"
+        content="Browse and purchase digital artwork by Clint Ratliff. High-resolution illustrations, paintings, and sculpture prints available for instant download.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__logo">
+                Clint Ratliff <span>Art & Illustration</span>
+            </a>
+            <div class="nav__links" id="navLinks">
+                <a href="index.html" class="nav__link">Home</a>
+                <a href="shop.html" class="nav__link nav__link--active">Shop</a>
+                <a href="services.html" class="nav__link">Services</a>
+                <a href="about.html" class="nav__link">About</a>
+                <a href="contact.html" class="nav__link">Contact</a>
+                <div class="nav__cart" id="navCartBtn" title="View Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 01-8 0" />
+                    </svg>
+                    <span class="nav__cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+            <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <p class="label-text page-hero__label fade-in">Digital Artwork</p>
+            <h1 class="page-hero__title fade-in fade-in-delay-1">Art Shop</h1>
+            <div class="divider divider--center fade-in fade-in-delay-2"></div>
+            <p class="page-hero__desc fade-in fade-in-delay-2">
+                Browse and purchase high-resolution digital artwork. Each piece is delivered as an instant digital
+                download after purchase.
+            </p>
+        </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="section--sm">
+        <div class="container">
+            <div class="filter-bar fade-in">
+                <button class="filter-btn filter-btn--active" data-filter="all">All Works</button>
+                <button class="filter-btn" data-filter="illustration">Illustrations</button>
+                <button class="filter-btn" data-filter="sculpture">Sculptures</button>
+                <button class="filter-btn" data-filter="painting">Paintings</button>
+                <button class="filter-btn" data-filter="drawing">Drawings</button>
+                <button class="filter-btn" data-filter="digital">Digital Art</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artwork Grid -->
+    <section class="section--sm">
+        <div class="container container--wide">
+            <div class="artwork-grid" id="artworkGrid">
+                <!-- Products are injected by shop.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <a href="index.html" class="nav__logo">
+                        Clint Ratliff <span>Art & Illustration</span>
+                    </a>
+                    <p>Bridging storytelling and visual art through dynamic illustrations, sculptures, and digital
+                        creations.</p>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Navigate</h4>
+                    <a href="index.html" class="footer__link">Home</a>
+                    <a href="shop.html" class="footer__link">Art Shop</a>
+                    <a href="services.html" class="footer__link">Services</a>
+                    <a href="about.html" class="footer__link">About</a>
+                    <a href="contact.html" class="footer__link">Contact</a>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Services</h4>
+                    <a href="services.html" class="footer__link">Character Illustration</a>
+                    <a href="services.html" class="footer__link">Book Covers</a>
+                    <a href="services.html" class="footer__link">3D Sculpture Design</a>
+                    <a href="services.html" class="footer__link">Custom Portraits</a>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Contact</h4>
+                    <a href="mailto:clintratliff333@gmail.com" class="footer__link">clintratliff333@gmail.com</a>
+                    <a href="contact.html" class="footer__link">Inquiry Form</a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Clint Ratliff. All rights reserved.</p>
+                <p>Crafted with passion for art</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-panel__header">
+            <span class="cart-panel__title">Shopping Cart</span>
+            <button class="cart-panel__close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-panel__items" id="cartItems">
+            <p class="cart-panel__empty">Your cart is empty</p>
+        </div>
+        <div class="cart-panel__footer">
+            <div class="cart-panel__total">
+                <span>Total</span>
+                <span class="cart-panel__total-amount" id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn--primary btn--full" id="checkoutBtn" disabled>Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal">
+            <div class="modal__header">
+                <span class="modal__title">Checkout</span>
+                <button class="modal__close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal__body" id="checkoutBody">
+                <div style="margin-bottom: var(--space-md);">
+                    <p class="label-text" style="margin-bottom: var(--space-sm);">Order Summary</p>
+                    <div id="checkoutSummary"></div>
+                    <div
+                        style="display:flex; justify-content:space-between; font-weight:700; margin-top:var(--space-sm); padding-top:var(--space-sm); border-top:1px solid var(--border);">
+                        <span>Total</span>
+                        <span style="color:var(--accent);" id="checkoutTotal">$0.00</span>
+                    </div>
+                </div>
+
+                <p class="label-text" style="margin-bottom: var(--space-sm);">Select Payment Method</p>
+
+                <div class="payment-option payment-option--active" data-payment="paypal" id="paypalOption">
+                    <div class="payment-option__title">💳 PayPal</div>
+                    <div class="payment-option__desc">Pay securely via PayPal. Instant digital download after payment.
+                    </div>
+                </div>
+
+                <div class="payment-option" data-payment="cashapp" id="cashappOption">
+                    <div class="payment-option__title">📱 Cash App / Manual Payment</div>
+                    <div class="payment-option__desc">Send payment via Cash App. Download link sent after confirmation.
+                    </div>
+                </div>
+
+                <!-- PayPal Container -->
+                <div id="paypalContainer" style="margin-top: var(--space-md);">
+                    <div id="paypal-button-container" style="min-height: 50px;">
+                        <div
+                            style="background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-md); text-align: center;">
+                            <p style="color: var(--text-muted); font-size: 0.875rem;">PayPal buttons will load here when
+                                configured with your PayPal Client ID.</p>
+                            <p style="color: var(--accent); font-size: 0.8125rem; margin-top: 0.5rem;">Set your PayPal
+                                Client ID in shop.js to enable live payments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cash App Container -->
+                <div id="cashappContainer" style="display: none; margin-top: var(--space-md);">
+                    <div
+                        style="background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-md);">
+                        <h4 style="margin-bottom: var(--space-sm);">Cash App Payment Instructions</h4>
+                        <p style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: var(--space-sm);">
+                            1. Send payment via Cash App to: <strong style="color: var(--accent);">$Cashtag</strong><br>
+                            2. Use your email as reference<br>
+                            3. Send screenshot of payment to <strong
+                                style="color: var(--accent);">clintratliff333@gmail.com</strong><br>
+                            4. Download link will be sent within 24 hours
+                        </p>
+                        <div class="form__group">
+                            <label class="form__label">Your Email Address</label>
+                            <input type="email" class="form__input" placeholder="your@email.com" id="cashappEmail">
+                        </div>
+                        <button class="btn btn--primary btn--full" id="cashappSubmit">I've Sent Payment</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+
+</html>
